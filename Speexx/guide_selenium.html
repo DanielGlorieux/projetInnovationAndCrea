@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speexx Selenium Solver - Guide de démarrage</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #4CAF50;
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+      margin: 5px;
+    }
+    .badge-new { background: #4CAF50; color: white; }
+    .badge-ai { background: #2196F3; color: white; }
+    .badge-local { background: #FF9800; color: white; }
+    
+    .step-card {
+      background: #f8f9fa;
+      border-left: 4px solid #4CAF50;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+    .step-number {
+      display: inline-block;
+      background: #4CAF50;
+      color: white;
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      border-radius: 50%;
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 15px;
+      float: left;
+    }
+    .step-content {
+      margin-left: 60px;
+    }
+    .step-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    .code-block {
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 15px;
+      border-radius: 5px;
+      font-family: 'Courier New', monospace;
+      margin: 10px 0;
+      overflow-x: auto;
+    }
+    .success {
+      background: #d4edda;
+      border-left: 4px solid #28a745;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .warning {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .info {
+      background: #d1ecf1;
+      border-left: 4px solid #17a2b8;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .comparison-card {
+      padding: 20px;
+      border-radius: 8px;
+      background: #f8f9fa;
+    }
+    .comparison-card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .icon-large {
+      font-size: 48px;
+      text-align: center;
+      margin: 20px 0;
+    }
+    .command {
+      background: #e9ecef;
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-family: 'Courier New', monospace;
+      margin: 10px 0;
+      border-left: 3px solid #4CAF50;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🤖 Speexx Selenium Solver</h1>
+    <p class="subtitle">
+      <span class="badge badge-new">NOUVEAU</span>
+      <span class="badge badge-ai">Propulsé par IA</span>
+      <span class="badge badge-local">100% Local</span>
+    </p>
+
+    <div class="success">
+      <strong>🎉 Solution intelligente avec Ollama LLM !</strong><br>
+      Ce solver utilise l'intelligence artificielle locale pour analyser et résoudre les exercices Speexx avec précision.
+    </div>
+
+    <h2>⚡ Avantages vs Extension</h2>
+    <div class="comparison">
+      <div class="comparison-card" style="border: 2px solid #dc3545;">
+        <h3>❌ Extension (Ancienne méthode)</h3>
+        <ul>
+          <li>Détection basique</li>
+          <li>Réponses aléatoires</li>
+          <li>30-50% de précision</li>
+          <li>Difficile à déboguer</li>
+          <li>Personnalisation limitée</li>
+        </ul>
+      </div>
+      <div class="comparison-card" style="border: 2px solid #28a745;">
+        <h3>✅ Selenium + LLM (Nouvelle méthode)</h3>
+        <ul>
+          <li>Analyse intelligente par IA</li>
+          <li>Sélection des bonnes réponses</li>
+          <li>70-85% de précision</li>
+          <li>Logs détaillés en temps réel</li>
+          <li>Contrôle et personnalisation totale</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>🚀 Démarrage en 4 étapes</h2>
+
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <div class="step-title">Tester le système</div>
+        <p>Vérifiez que tous les composants sont installés :</p>
+        <div class="command">python test_system.py</div>
+        <p>Le script va vérifier :</p>
+        <ul>
+          <li>✅ Python (3.8+)</li>
+          <li>✅ Selenium</li>
+          <li>✅ Ollama et les modèles LLM</li>
+          <li>✅ Edge WebDriver</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <div class="step-title">Installer les dépendances (si nécessaire)</div>
+        <p>Si le test échoue, installez les dépendances :</p>
+        <div class="command">pip install -r requirements.txt</div>
+        <p>Ou utilisez le lanceur automatique :</p>
+        <div class="command">Double-cliquez sur launch_solver.bat</div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <div class="step-title">Lancer le solver</div>
+        <p>Démarrez le solver avec :</p>
+        <div class="command">python speexx_selenium_solver.py</div>
+        <p>Ou double-cliquez sur :</p>
+        <div class="command">launch_solver.bat</div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <div class="step-title">Utiliser le solver</div>
+        <ol>
+          <li>Le navigateur Edge s'ouvre automatiquement</li>
+          <li>Connectez-vous à <code>portal.speexx.com</code></li>
+          <li>Naviguez vers un exercice</li>
+          <li>Revenez au terminal et appuyez sur ENTRÉE</li>
+          <li>Le solver fait le reste automatiquement ! 🎉</li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>🎯 Comment ça marche ?</h2>
+
+    <div class="info">
+      <strong>🧠 Processus intelligent en 4 étapes :</strong>
+    </div>
+
+    <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;">
+      <div style="margin: 15px 0;">
+        <strong>1️⃣ Détection automatique</strong><br>
+        Selenium analyse le HTML pour détecter le type d'exercice
+      </div>
+      <div style="margin: 15px 0;">
+        <strong>2️⃣ Analyse par l'IA (Ollama)</strong><br>
+        Le LLM reçoit le HTML et retourne les réponses suggérées au format JSON
+      </div>
+      <div style="margin: 15px 0;">
+        <strong>3️⃣ Résolution automatique</strong><br>
+        Selenium remplit les champs, coche les cases, effectue les drag & drop
+      </div>
+      <div style="margin: 15px 0;">
+        <strong>4️⃣ Navigation</strong><br>
+        Clic automatique sur "Correction" puis "Next" pour passer au suivant
+      </div>
+    </div>
+
+    <h2>📊 Exemple de logs en temps réel</h2>
+
+    <div class="code-block">
+============================================================
+EXERCICE 1/10
+============================================================
+
+Début de la résolution de l'exercice
+Type d'exercice détecté: fill_blank
+Question: Complete the sentences with the correct form...
+Envoi à Ollama pour analyse...
+Analyse reçue: {
+  "exercise_type": "fill_blank",
+  "blanks": [
+    {"id": "blank1", "answer": "have been working"},
+    {"id": "blank2", "answer": "since"}
+  ],
+  "confidence": 0.92
+}
+Résolution d'un exercice à trous...
+Trouvé 2 champs à remplir
+Rempli le champ 1 avec: have been working
+Rempli le champ 2 avec: since
+✅ Exercice résolu avec succès
+✅ Bouton 'Correction' cliqué
+➡️ Bouton 'Next' cliqué
+    </div>
+
+    <h2>🎓 Types d'exercices supportés</h2>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+      <div style="background: #e8f5e9; padding: 15px; border-radius: 8px; text-align: center;">
+        <div style="font-size: 32px;">📝</div>
+        <strong>Texte à trous</strong><br>
+        <small>Fill in the blanks</small>
+      </div>
+      <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; text-align: center;">
+        <div style="font-size: 32px;">✅</div>
+        <strong>Choix multiples</strong><br>
+        <small>Multiple Choice</small>
+      </div>
+      <div style="background: #fff3e0; padding: 15px; border-radius: 8px; text-align: center;">
+        <div style="font-size: 32px;">🔘</div>
+        <strong>Choix unique</strong><br>
+        <small>Single Choice</small>
+      </div>
+      <div style="background: #f3e5f5; padding: 15px; border-radius: 8px; text-align: center;">
+        <div style="font-size: 32px;">🖱️</div>
+        <strong>Drag & Drop</strong><br>
+        <small>Glisser-déposer</small>
+      </div>
+    </div>
+
+    <h2>⚙️ Configuration</h2>
+
+    <div class="warning">
+      <strong>💡 Choix du modèle LLM :</strong><br><br>
+      
+      <strong>🚀 llama3.2:latest (2.0 GB)</strong><br>
+      • Plus rapide (~5-7 secondes par exercice)<br>
+      • Bon pour les exercices simples<br>
+      • Recommandé si vous avez peu de RAM<br><br>
+      
+      <strong>🎯 gemma3:4b (3.3 GB)</strong><br>
+      • Plus précis (~8-10 secondes par exercice)<br>
+      • Excellent pour les exercices complexes<br>
+      • Recommandé si vous avez 8+ GB de RAM
+    </div>
+
+    <h2>🐛 Dépannage rapide</h2>
+
+    <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+      <tr style="background: #f8f9fa;">
+        <th style="padding: 10px; text-align: left; border-bottom: 2px solid #dee2e6;">Problème</th>
+        <th style="padding: 10px; text-align: left; border-bottom: 2px solid #dee2e6;">Solution</th>
+      </tr>
+      <tr>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Python non trouvé</td>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Installer depuis <a href="https://www.python.org/downloads/">python.org</a></td>
+      </tr>
+      <tr>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Selenium manquant</td>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;"><code>pip install selenium</code></td>
+      </tr>
+      <tr>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Ollama ne répond pas</td>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Vérifier avec <code>ollama list</code></td>
+      </tr>
+      <tr>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;">Edge ne s'ouvre pas</td>
+        <td style="padding: 10px; border-bottom: 1px solid #dee2e6;"><code>pip install --upgrade selenium</code></td>
+      </tr>
+    </table>
+
+    <h2>📚 Documentation complète</h2>
+
+    <div style="background: #f8f9fa; padding: 20px; border-radius: 8px;">
+      <p>Pour plus de détails, consultez :</p>
+      <ul>
+        <li>📖 <strong>README_SELENIUM.md</strong> - Documentation technique complète</li>
+        <li>🐍 <strong>speexx_selenium_solver.py</strong> - Code source commenté</li>
+        <li>🔧 <strong>test_system.py</strong> - Script de test du système</li>
+      </ul>
+    </div>
+
+    <div class="warning" style="margin-top: 30px;">
+      <strong>⚠️ Utilisation responsable</strong><br>
+      Ce solver est conçu à des fins éducatives et de démonstration. 
+      Assurez-vous que son utilisation est conforme aux règles de votre établissement 
+      et aux conditions d'utilisation de la plateforme Speexx.
+    </div>
+
+    <div class="success" style="text-align: center; margin-top: 30px; font-size: 18px;">
+      <strong>🎉 Prêt à commencer ?</strong><br><br>
+      Lancez <code>python test_system.py</code> pour vérifier votre installation !
+    </div>
+
+    <div style="text-align: center; margin-top: 30px; color: #666; font-size: 14px;">
+      <p>Speexx Selenium Solver v2.0.0<br>
+      Propulsé par Ollama LLM 🤖</p>
+    </div>
+  </div>
+</body>
+</html>

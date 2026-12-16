@@ -1,0 +1,137 @@
+================================================================================
+            QUIZ - SCRUM EN PRATIQUE
+        12 Questions - Examen de Comprehension
+================================================================================
+
+Question 1: Quel est le role principal du Product Owner?
+  A) Gerer les taches techniques et superviser les developpeurs
+  B) Etre le principal interlocuteur du client et prioriser la vision du produit
+  C) Organiser les reunions quotidiennes et resoudre les conflits
+  D) Assurer la qualite technique et la mise en place du Definition of Done
+
+Question 2: Quelle est la duree maximale recommandee pour un sprint?
+  A) 2 semaines
+  B) 1 mois (4 semaines)
+  C) 6 semaines
+  D) 3 mois
+
+Question 3: Combien de personnes doit compter une equipe de developpement?
+  A) Entre 1 et 3 personnes
+  B) Entre 5 et 10 personnes
+  C) Entre 1 et 8 personnes
+  D) Plus de 10 personnes pour plus d efficacite
+
+Question 4: Quel est le responsable principal de la gestion des conflits?
+  A) Le Product Owner qui gere tout
+  B) Le Scrum Master agissant comme coach bienveillant
+  C) Le lead technique de l equipe
+  D) Chaque developpeur individuellement
+
+Question 5: Qu est-ce que la Definition of Done (DoD)?
+  A) Une liste de toutes les fonctionnalites qui seront developpees
+  B) Une liste de criteres a verifier pour determiner si les user stories sont reellement terminees
+  C) Le calendrier du sprint
+  D) Les feedbacks des clients apres la deploiement
+
+Question 6: Quel est le pilar fondamental de Scrum qui necessite la regularite?
+  A) Le backlog produit
+  B) La retrospective
+  C) Le sprint
+  D) La revue du sprint
+
+Question 7: Combien de roles principaux sont definis dans le framework Scrum?
+  A) 2 roles
+  B) 3 roles
+  C) 4 roles
+  D) 5 roles
+
+Question 8: Quelle est la duree recommandee pour une reunion de planning (sprint 1 sem)?
+  A) 30 minutes
+  B) 1 a 2 heures
+  C) 3 a 4 heures
+  D) Une journee complete
+
+Question 9: Quel est l objectif principal du backlog produit?
+  A) Mesurer la productivite de l equipe
+  B) Documenter tous les bugs decouverts
+  C) Planification, organisation, suivi et analyse de resultat
+  D) Tracker uniquement les taches completes
+
+Question 10: Qu est-ce qui caracterise l approche Scrum par rapport au cycle en V?
+  A) Plus de documentation exhaustive et meilleure prediction
+  B) Iteratif et incremental avec feedback rapide et adaptation
+  C) Plus de hierarchie et de planning detaille
+  D) Resistance au changement et cycles longs
+
+Question 11: Quelle est la duree maximale d une reunion quotidienne (daily)?
+  A) 5 minutes
+  B) 15 minutes
+  C) 30 minutes
+  D) 1 heure
+
+Question 12: Quel est le principal objectif de la retrospective?
+  A) Presenter les fonctionnalites completees au client
+  B) Obtenir du feedback sur la culture produit et developpement
+  C) Planifier les taches de la prochaine semaine
+  D) Verifier la qualite des livrables
+
+================================================================================
+
+                        CORRECTIONS ET EXPLICATIONS
+
+================================================================================
+
+Q1: REPONSE CORRECTE = B
+Explication: Le Product Owner s occupe du quoi: la vision/valeur produit, 
+affine et priorise, et est le principal interlocuteur du client et responsable 
+du resultat.
+
+Q2: REPONSE CORRECTE = B
+Explication: Selon les slides, le sprint a une duree fixe inferieure a 1 mois, 
+sans chevauchement et reguliere. La duree maximale est donc 1 mois.
+
+Q3: REPONSE CORRECTE = C
+Explication: Les operationnels/developpeurs doivent etre entre 1 et 8 personnes 
+pour maintenir une bonne coordination tout en preservant l auto-organisation.
+
+Q4: REPONSE CORRECTE = B
+Explication: Le Scrum Master s occupe du cadre: soutien et coach bienveillant, 
+gestion de conflit, motivation et aide a l auto-organisation et a la bonne gestion.
+
+Q5: REPONSE CORRECTE = B
+Explication: La Definition of Done (DoD) est une liste de criteres a verifier 
+pour determiner si les user stories sont vraiment terminees. Elle determine le 
+resultat du sprint et est garante de la qualite.
+
+Q6: REPONSE CORRECTE = C
+Explication: Le sprint est l horloge du projet avec une duree fixe, reguliere 
+et sans chevauchement. C est le pilar fondamental de la structure temporelle Scrum.
+
+Q7: REPONSE CORRECTE = B
+Explication: Scrum definit 3 roles principaux: le Product Owner, les 
+operationnels/developpeurs, et le Scrum Master. Les intervenants externes ne 
+sont pas des roles Scrum formels.
+
+Q8: REPONSE CORRECTE = B
+Explication: Les slides indiquent souvent 1h a 2h/semaine pour le planning du 
+sprint. Cette duree depend de la duree du sprint.
+
+Q9: REPONSE CORRECTE = C
+Explication: Le backlog produit est le nerf de la guerre avec pour objectifs 
+principaux: planification, organisation, suivi et analyse de resultat.
+
+Q10: REPONSE CORRECTE = B
+Explication: Scrum est iteratif et incremental avec feedback rapide et adaptation, 
+tandis que le cycle en V est predictif avec planification detaillee et documentation 
+exhaustive, avec resistance au changement.
+
+Q11: REPONSE CORRECTE = B
+Explication: La reunion quotidienne (daily standup) dure moins de 15 minutes pour 
+rester efficace et concentree sur l inspection et l adaptation.
+
+Q12: REPONSE CORRECTE = B
+Explication: La retrospective, organisee apres la revue, dure 45 min/semaine de 
+sprint et permet un feedback sur la culture produit et developpement, pas sur la 
+demonstration des livrables en eux-memes.
+
+================================================================================

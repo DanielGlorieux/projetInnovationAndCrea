@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 300;
+    src: url('/static/fonts-105/roboto/roboto-light.woff2') format('woff2'),
+    url('/static/fonts-105/roboto/roboto-light.woff') format('woff'),
+    url('/static/fonts-105/roboto/roboto-light.eot#iefix') format('embedded-opentype'),
+    url('/static/fonts-105/roboto/roboto-light.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/static/fonts-105/roboto/roboto-regular.woff2') format('woff2'),
+    url('/static/fonts-105/roboto/roboto-regular.woff') format('woff'),
+    url('/static/fonts-105/roboto/roboto-regular.eot#iefix') format('embedded-opentype'),
+    url('/static/fonts-105/roboto/roboto-regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 500;
+    src: url('/static/fonts-105/roboto/roboto-medium.woff2') format('woff2'),
+    url('/static/fonts-105/roboto/roboto-medium.woff') format('woff'),
+    url('/static/fonts-105/roboto/roboto-medium.eot#iefix') format('embedded-opentype'),
+    url('/static/fonts-105/roboto/roboto-medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url('/static/fonts-105/roboto/roboto-bold.woff2') format('woff2'),
+    url('/static/fonts-105/roboto/roboto-bold.woff') format('woff'),
+    url('/static/fonts-105/roboto/roboto-bold.eot#iefix') format('embedded-opentype'),
+    url('/static/fonts-105/roboto/roboto-bold.ttf') format('truetype');
+}
+

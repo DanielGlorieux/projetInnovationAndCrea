@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide d'installation - Speexx Auto Solver</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #4CAF50;
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #333;
+      border-bottom: 2px solid #4CAF50;
+      padding-bottom: 10px;
+      margin-top: 30px;
+    }
+    .step {
+      background: #f5f5f5;
+      padding: 15px;
+      margin: 15px 0;
+      border-left: 4px solid #4CAF50;
+      border-radius: 4px;
+    }
+    .step-number {
+      display: inline-block;
+      background: #4CAF50;
+      color: white;
+      width: 30px;
+      height: 30px;
+      line-height: 30px;
+      text-align: center;
+      border-radius: 50%;
+      margin-right: 10px;
+      font-weight: bold;
+    }
+    code {
+      background: #e8e8e8;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Courier New', monospace;
+      font-size: 14px;
+    }
+    .warning {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .success {
+      background: #d4edda;
+      border-left: 4px solid #28a745;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .feature {
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .feature-icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .button {
+      display: inline-block;
+      background: #4CAF50;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px 5px;
+      transition: background 0.3s;
+    }
+    .button:hover {
+      background: #45a049;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .screenshot-placeholder {
+      background: #e9ecef;
+      border: 2px dashed #ccc;
+      padding: 40px;
+      text-align: center;
+      color: #666;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Speexx Auto Solver</h1>
+    <p class="subtitle">Extension Microsoft Edge pour automatiser vos exercices Speexx</p>
+
+    <div class="success">
+      <strong>🎉 Extension prête à l'emploi !</strong><br>
+      Suivez les étapes ci-dessous pour installer et utiliser l'extension.
+    </div>
+
+    <h2>📋 Fonctionnalités</h2>
+    <div class="feature-list">
+      <div class="feature">
+        <div class="feature-icon">✅</div>
+        <strong>Choix multiples</strong><br>
+        <small>Multiple Choice</small>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔘</div>
+        <strong>Choix unique</strong><br>
+        <small>Single Choice</small>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📝</div>
+        <strong>Texte à trous</strong><br>
+        <small>Fill in the blanks</small>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🖱️</div>
+        <strong>Drag & Drop</strong><br>
+        <small>Glisser-déposer</small>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔄</div>
+        <strong>Phrases mélangées</strong><br>
+        <small>Scrambled sentences</small>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <strong>Sélection</strong><br>
+        <small>Text marking</small>
+      </div>
+    </div>
+
+    <h2>🚀 Installation (5 minutes)</h2>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      <strong>Ouvrir Microsoft Edge</strong><br>
+      Lancez votre navigateur Microsoft Edge.
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      <strong>Accéder aux extensions</strong><br>
+      Dans la barre d'adresse, tapez : <code>edge://extensions/</code> et appuyez sur Entrée.
+    </div>
+
+    <div class="step">
+      <span class="step-number">3</span>
+      <strong>Activer le mode développeur</strong><br>
+      En bas à gauche de la page, activez le bouton <strong>"Mode développeur"</strong>.
+    </div>
+
+    <div class="step">
+      <span class="step-number">4</span>
+      <strong>Charger l'extension</strong><br>
+      Cliquez sur <strong>"Charger l'extension décompressée"</strong> et sélectionnez le dossier :<br>
+      <code>C:\Users\danie\Desktop\ProjetInno\Speexx\SpeexxAutoSolver</code>
+    </div>
+
+    <div class="step">
+      <span class="step-number">5</span>
+      <strong>Vérifier l'installation</strong><br>
+      L'extension <strong>Speexx Auto Solver</strong> devrait maintenant apparaître dans votre liste d'extensions avec une icône verte.
+    </div>
+
+    <div class="success">
+      <strong>✅ Installation terminée !</strong><br>
+      L'extension est maintenant prête à être utilisée.
+    </div>
+
+    <h2>📖 Utilisation</h2>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      <strong>Se connecter à Speexx</strong><br>
+      Allez sur <a href="https://portal.speexx.com" target="_blank">portal.speexx.com</a> et connectez-vous avec vos identifiants.
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      <strong>Ouvrir un exercice</strong><br>
+      Naviguez vers vos exercices et ouvrez n'importe quel exercice de votre cours.
+    </div>
+
+    <div class="step">
+      <span class="step-number">3</span>
+      <strong>Lancer l'extension</strong><br>
+      Cliquez sur l'icône de l'extension dans la barre d'outils (en haut à droite).<br>
+      Si vous ne la voyez pas, cliquez sur le bouton des extensions (puzzle) puis épinglez Speexx Auto Solver.
+    </div>
+
+    <div class="step">
+      <span class="step-number">4</span>
+      <strong>Démarrer l'automatisation</strong><br>
+      Dans la popup qui s'ouvre, cliquez sur <strong>"▶️ Démarrer l'automatisation"</strong>.<br>
+      L'extension va maintenant résoudre les exercices automatiquement !
+    </div>
+
+    <div class="step">
+      <span class="step-number">5</span>
+      <strong>Observer le processus</strong><br>
+      L'extension va :
+      <ul>
+        <li>Détecter le type d'exercice</li>
+        <li>Le résoudre automatiquement</li>
+        <li>Cliquer sur "Correction"</li>
+        <li>Passer à l'exercice suivant</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <span class="step-number">6</span>
+      <strong>Arrêter si nécessaire</strong><br>
+      Pour arrêter l'automatisation, cliquez à nouveau sur l'icône et choisissez <strong>"⏹️ Arrêter"</strong>.
+    </div>
+
+    <h2>🔧 Dépannage</h2>
+
+    <div class="step">
+      <strong>🐛 L'extension ne démarre pas</strong>
+      <ul>
+        <li>Vérifiez que vous êtes bien sur une page <code>portal.speexx.com</code></li>
+        <li>Rechargez la page avec F5</li>
+        <li>Vérifiez que l'extension est bien activée dans <code>edge://extensions/</code></li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <strong>🐛 Les exercices ne sont pas résolus</strong>
+      <ul>
+        <li>Ouvrez la console développeur (F12) pour voir les logs</li>
+        <li>Vérifiez le type d'exercice détecté dans les logs</li>
+        <li>Certains exercices spécifiques peuvent nécessiter des ajustements</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <strong>🐛 L'extension s'arrête après quelques exercices</strong>
+      <ul>
+        <li>Augmentez les délais dans <code>content.js</code> si votre connexion est lente</li>
+        <li>Vérifiez que le bouton "Suivant" est bien présent sur la page</li>
+      </ul>
+    </div>
+
+    <h2>🔍 Mode Debug</h2>
+
+    <p>Pour voir ce que fait l'extension en temps réel :</p>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      Appuyez sur <strong>F12</strong> pour ouvrir les outils de développement
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      Allez dans l'onglet <strong>Console</strong>
+    </div>
+
+    <div class="step">
+      <span class="step-number">3</span>
+      Vous verrez des messages comme :
+      <ul>
+        <li>🚀 Speexx Auto Solver démarré</li>
+        <li>🔍 Analyse de l'exercice en cours...</li>
+        <li>📝 Type d'exercice détecté: ...</li>
+        <li>🎯 Résolution de l'exercice de type: ...</li>
+        <li>✅ Clic sur correction</li>
+        <li>➡️ Passage à l'exercice suivant...</li>
+      </ul>
+    </div>
+
+    <h2>📊 Analyser un exercice</h2>
+
+    <p>Si un exercice n'est pas reconnu, vous pouvez utiliser l'analyseur :</p>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      Ouvrez la console (F12)
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      Copiez tout le contenu du fichier <code>analyzer.js</code>
+    </div>
+
+    <div class="step">
+      <span class="step-number">3</span>
+      Collez-le dans la console et appuyez sur Entrée
+    </div>
+
+    <div class="step">
+      <span class="step-number">4</span>
+      L'analyseur va afficher toutes les informations sur l'exercice actuel
+    </div>
+
+    <div class="warning">
+      <strong>⚠️ Important</strong><br>
+      Cette extension est conçue à des fins éducatives et de démonstration. 
+      Assurez-vous que son utilisation est conforme aux conditions d'utilisation 
+      de la plateforme Speexx et aux règles de votre établissement.
+    </div>
+
+    <h2>📞 Support</h2>
+
+    <p>Pour toute question ou amélioration :</p>
+    <ul>
+      <li>Consultez le fichier <code>README.md</code> pour plus de détails techniques</li>
+      <li>Vérifiez les logs dans la console (F12)</li>
+      <li>Utilisez l'analyseur (<code>analyzer.js</code>) pour comprendre la structure des exercices</li>
+    </ul>
+
+    <div class="success" style="text-align: center; margin-top: 40px;">
+      <strong>🎉 Bon apprentissage avec Speexx Auto Solver !</strong>
+    </div>
+  </div>
+</body>
+</html>
